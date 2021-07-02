@@ -1,8 +1,10 @@
-# Kubernetes Learning
-
 ## What is k8s
 
+
+
 ## Main k8s components
+
+
 
 ## Minukube and kubectl - Setup
 
